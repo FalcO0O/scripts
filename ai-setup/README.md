@@ -17,7 +17,12 @@ Setup scripts and rules for AI assistants.
 
 ## Usage
 
-Run the script and choose whether to install globally or locally.
+Run the script and choose whether to install globally or into a local project directory:
+
+- **Global (default):** creates missing directories if needed and installs the rules to `~/.gemini/AGENTS.md` (Antigravity / Gemini CLI), `~/.claude/CLAUDE.md` (Claude Code), `~/.codex/AGENTS.md` (OpenAI Codex), and `~/.config/opencode/AGENTS.md` (OpenCode). If a legacy `~/.gemini/GEMINI.md` exists, the script warns you so you can remove it.
+- **Local project directory:** installs `AGENTS.md` into the selected repository or directory.
+
+If any target file already exists, the script asks before overwriting and saves a `.bak` backup alongside it.
 
 ### 1. Run directly in terminal (without cloning)
 
