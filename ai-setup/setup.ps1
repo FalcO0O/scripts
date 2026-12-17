@@ -1,12 +1,12 @@
 & {
-    # 1. Locate GEMINI.md (locally if cloned, or fetch from GitHub if pasted into terminal)
+    # 1. Locate AGENTS.md (locally if cloned, or fetch from GitHub if pasted into terminal)
     $localSource = $null
-    if ($PSScriptRoot -and (Test-Path (Join-Path $PSScriptRoot "GEMINI.md"))) {
-        $localSource = Join-Path $PSScriptRoot "GEMINI.md"
-    } elseif (Test-Path ".\ai-setup\GEMINI.md") {
-        $localSource = (Resolve-Path ".\ai-setup\GEMINI.md").Path
-    } elseif (Test-Path ".\GEMINI.md") {
-        $localSource = (Resolve-Path ".\GEMINI.md").Path
+    if ($PSScriptRoot -and (Test-Path (Join-Path $PSScriptRoot "AGENTS.md"))) {
+        $localSource = Join-Path $PSScriptRoot "AGENTS.md"
+    } elseif (Test-Path ".\ai-setup\AGENTS.md") {
+        $localSource = (Resolve-Path ".\ai-setup\AGENTS.md").Path
+    } elseif (Test-Path ".\AGENTS.md") {
+        $localSource = (Resolve-Path ".\AGENTS.md").Path
     }
 
     Write-Host "`n=== AI Rules Setup ===" -ForegroundColor Cyan
@@ -41,7 +41,7 @@
         }
     }
 
-    $destFile = Join-Path $resolvedDir "GEMINI.md"
+    $destFile = Join-Path $resolvedDir "AGENTS.md"
 
     # Check for existing file
     if (Test-Path $destFile) {
@@ -60,13 +60,13 @@
         }
     }
 
-    # Install GEMINI.md
+    # Install AGENTS.md
     try {
         if ($localSource) {
             Copy-Item -Path $localSource -Destination $destFile -Force -ErrorAction Stop
         } else {
-            $url = "https://raw.githubusercontent.com/FalcO0O/scripts/master/ai-setup/GEMINI.md"
-            Write-Host "Downloading GEMINI.md from GitHub..."
+            $url = "https://raw.githubusercontent.com/FalcO0O/scripts/master/ai-setup/AGENTS.md"
+            Write-Host "Downloading AGENTS.md from GitHub..."
             Invoke-WebRequest -Uri $url -OutFile $destFile -ErrorAction Stop
         }
     } catch {
@@ -74,7 +74,7 @@
         exit 1
     }
 
-    Write-Host "`n[+] Done! Installed GEMINI.md to:" -ForegroundColor Green
+    Write-Host "`n[+] Done! Installed AGENTS.md to:" -ForegroundColor Green
     Write-Host "    $destFile" -ForegroundColor Gray
     exit 0
 }

@@ -1,4 +1,4 @@
-# Instrukcje i Zasady (GEMINI.md)
+# Instrukcje i Zasady (AGENTS.md)
 
 ## 1. Twarde ograniczenia (CRITICAL)
 Reguły nadrzędne wobec wszystkich pozostałych instrukcji (w tym lokalnych plików projektu):
@@ -39,7 +39,8 @@ Reguły nadrzędne wobec wszystkich pozostałych instrukcji (w tym lokalnych pli
 
 ---
 
-## 6. Dokumentacja (README i docs)
+## 6. Dokumentacja i treści opisowe (README, docs, Markdown, raporty, maile)
+- **Pisanie i poprawki w osobnym subagencie:** Tworzenie oraz edycję dokumentacji (`README`, `docs`, pliki Markdown), a także pisanie pobocznych raportów, maili, podsumowań i innych treści twórczych/opisowych (zarówno do plików, jak i bezpośrednio w odpowiedzi na czacie) zlecaj świeżemu subagentowi. Przekazuj mu wyłącznie cel, twarde fakty oraz ewentualne ścieżki do źródeł w repozytorium — bez historii decyzji, odrzuconych opcji, rozważań i dygresji z bieżącego czatu. Przy treściach na czat subagent zwraca gotowy tekst, który przekazujesz użytkownikowi bez dopisywania wątków z rozmowy.
 - Twórz dokumentację w języku repozytorium, niezależnie od języka rozmowy (chyba że padnie inne polecenie).
 - W README i przewodnikach opisuj to, co użytkownik ma zrobić, jakie ma opcje oraz jakie widoczne efekty uboczne go dotyczą (modyfikowane pliki, tworzone kopie, fallbacki zmieniające zachowanie lub bezpieczeństwo). Pomijaj szczegóły implementacyjne działania w tle (nie dotyczy ADR i dokumentacji technicznej).
 - Każda sekcja musi mieć kontekst i logicznie łączyć się z całością (np. *Manual installation* zamiast oderwanej listy ścieżek na końcu). Unikaj oczywistych dopowiedzeń w nawiasach (np. *"globally (for every project)..."*) i generycznych list narzędzi/platform niewynikających z projektu.

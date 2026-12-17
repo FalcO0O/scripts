@@ -5,7 +5,7 @@ Setup scripts and rules for AI assistants.
 ---
 
 ## Rules Summary 
-### `GEMINI.md`
+### `AGENTS.md`
 
 - **Minimal Code:** Only essential code to achieve the goal, no unnecessary bloat or overengineering.
 - **Project-Aligned Comments:** Matches project language and style, placed only in non-obvious sections. No comments for self-explanatory code and no historical changelogs in comments.

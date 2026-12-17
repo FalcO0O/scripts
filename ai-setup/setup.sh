@@ -4,16 +4,16 @@
 
 set -e
 
-# 1. Locate GEMINI.md (locally if cloned, or fetch from GitHub if pasted into terminal)
+# 1. Locate AGENTS.md (locally if cloned, or fetch from GitHub if pasted into terminal)
 local_source=""
 script_dir="$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" 2>/dev/null && pwd || true)"
 
-if [ -n "$script_dir" ] && [ -f "$script_dir/GEMINI.md" ]; then
-    local_source="$script_dir/GEMINI.md"
-elif [ -f "./ai-setup/GEMINI.md" ]; then
-    local_source="./ai-setup/GEMINI.md"
-elif [ -f "./GEMINI.md" ]; then
-    local_source="./GEMINI.md"
+if [ -n "$script_dir" ] && [ -f "$script_dir/AGENTS.md" ]; then
+    local_source="$script_dir/AGENTS.md"
+elif [ -f "./ai-setup/AGENTS.md" ]; then
+    local_source="./ai-setup/AGENTS.md"
+elif [ -f "./AGENTS.md" ]; then
+    local_source="./AGENTS.md"
 fi
 
 printf '\n=== AI Rules Setup ===\n'
@@ -42,7 +42,7 @@ else
     fi
 fi
 
-dest_file="$dest_dir/GEMINI.md"
+dest_file="$dest_dir/AGENTS.md"
 
 if [ -f "$dest_file" ] || [ -L "$dest_file" ]; then
     printf '\n[!] File already exists: %s\n' "$dest_file"
@@ -60,14 +60,14 @@ if [ -f "$dest_file" ] || [ -L "$dest_file" ]; then
     esac
 fi
 
-# Install GEMINI.md
+# Install AGENTS.md
 if [ -n "$local_source" ]; then
     cp "$local_source" "$dest_file"
 else
-    url="https://raw.githubusercontent.com/FalcO0O/scripts/master/ai-setup/GEMINI.md"
-    printf 'Downloading GEMINI.md from GitHub...\n'
+    url="https://raw.githubusercontent.com/FalcO0O/scripts/master/ai-setup/AGENTS.md"
+    printf 'Downloading AGENTS.md from GitHub...\n'
     curl -fsSL "$url" -o "$dest_file"
 fi
 
-printf '\n[+] Done! Installed GEMINI.md to:\n    %s\n' "$dest_file"
+printf '\n[+] Done! Installed AGENTS.md to:\n    %s\n' "$dest_file"
 exit 0
